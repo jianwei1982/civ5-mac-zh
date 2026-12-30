@@ -1,0 +1,104 @@
+{
+  "target": "1.4.2",
+  "steam_build": "26577625",
+  "original_fonts": {
+    "UI/Fonts/Tw Cent MT/TwCenMT14.ggxml": "e22b4f0a063e3d2403a999ac8077eec46afcb60a3b13488ee1dad3a8da4ce78f",
+    "UI/Fonts/Tw Cent MT/TwCenMT16.ggxml": "ecd5910df12a3e1ed18fe355c456cd7b5bb633aca1e18103aa25bbf269fc1cc0",
+    "UI/Fonts/Tw Cent MT/TwCenMT18.ggxml": "5de22bbbf7b07910f6368f6e022c24316f97ce4657f9c8085e096b7920bc5c2f",
+    "UI/Fonts/Tw Cent MT/TwCenMT20.ggxml": "cfd9fb3f9f77bbc389a52be0800396cc0d8c6564d9dd3d1a3a3886dbd8e7f24f",
+    "UI/Fonts/Tw Cent MT/TwCenMT22.ggxml": "318e0deed1af3386497ca4f5908e1c2ad4e478a361bd7dab0fe72a5823ddf846",
+    "UI/Fonts/Tw Cent MT/TwCenMT24.ggxml": "ad33a1149cfa592ba9eb4822c1975f5edffa461a26f1bbf7bbc8a872f859e9b6"
+  },
+  "groups": {
+    "DLC/DLC_01/Gameplay/XML/Text": {
+      "depot": 16865,
+      "en": "2d45eeb5804ae901708940a6d0bd04db2c6541f401bd571574c7cc581adcdddc",
+      "zh": "2ab03ab514d9130bab25b2b4fd7cfa122dc7810d0d5cdba56d97a76fd9a50e01"
+    },
+    "DLC/DLC_02/Gameplay/XML/Text": {
+      "depot": 16867,
+      "en": "e6ff878288f0d313d885a10c7f38e30cad9286d525234ff5174bee80a03f7de7",
+      "zh": "96ced67982e114ffeda01b5e630141c03f5f33f85c01b0a8c6900e59cdf8fea1"
+    },
+    "DLC/DLC_03/Gameplay/XML/Text": {
+      "depot": 99610,
+      "en": "49b628b2f113166d160e23032a1b0832e14c9f97d688be29bdc2b38f930889ef",
+      "zh": "7e5dc443d480775f5934a35da0c216d9554f0f670a1145f50cea08050e9ae4b7"
+    },
+    "DLC/DLC_04/Gameplay/XML/Text": {
+      "depot": 99611,
+      "en": "5c6ea5925cf36a38f8739f993165ac46d651d0e6ef3f7e0e0c380faaf2a7a210",
+      "zh": "8a494ab361540b1ba6de87defd22d3f0999137c8098645b31c9cdc7c3500031d"
+    },
+    "DLC/DLC_05/Gameplay/XML/Text": {
+      "depot": 99612,
+      "en": "a40e07335a0f9c84ecc7273b6b170eff7d3424693a1e1a3c8ddbd527953acd78",
+      "zh": "e9ec8af28031ffdbb4e25f847f7ad1dad1a141b013d299c63a0b4c7db5eed01b"
+    },
+    "DLC/DLC_06/Gameplay/XML/Text": {
+      "depot": 99613,
+      "en": "97dc3c8a3298c4695b450ec46510d9c1467a93be651c77576c73771a9535e888",
+      "zh": "fde323dc8c2a957e5183610b4aa123c628a392cda5fa3321c464acf243ec36bd"
+    },
+    "DLC/DLC_07/Gameplay/XML/Text": {
+      "depot": 266720,
+      "en": "e1b2b663c47c274e99e701209a48a340dc46935ef2b02c82a99f3c1182fa4457",
+      "zh": "960af449acd3046858ca5883d1247e31504ec2e808dd09f0f848229ac2e7d34b"
+    },
+    "DLC/DLC_Deluxe/Gameplay/XML/Text": {
+      "depot": 16868,
+      "en": "303dbaa06cad1daa6068d6141ad811368a3fe178e8c430cbb67785a45f0a1456",
+      "zh": "9c0dd6844c42c63b1c15a3d4dd04b56970bf015444be1d77a0999e2aa94369f7"
+    },
+    "DLC/Expansion/DLC/DLC_01/Gameplay/XML/Text": {
+      "depot": 16870,
+      "en": "a8e2c534c8879d19ddc4bcfb48169af8e86e575efdb43e46da4e1c6d22bdbd3d",
+      "zh": "d5671f9b027af09a96ac5355cde41c001feeda5ff95e2cbf49d55f0991bcc1b0"
+    },
+    "DLC/Expansion/DLC/DLC_02/Gameplay/XML/Text": {
+      "depot": 16870,
+      "en": "6ac50c2ca5cfa543baaee5dc85ce1b177668eb5425ef45e8b32eed1dba6cb3e8",
+      "zh": "0edbee56f90fb2a24af5748ba1bac61f9a3152e1ae39e399261f46bde697dbb4"
+    },
+    "DLC/Expansion/DLC/DLC_03/Gameplay/XML/Text": {
+      "depot": 16870,
+      "en": "ad78e6b6be0520713d19d4018ed86fab3a4b4d3f6efd0656264cac4b0e9219b3",
+      "zh": "56f9a779b020248928950017989c8e76319a977728f787d28e76cfd9a278eabd"
+    },
+    "DLC/Expansion/DLC/DLC_04/Gameplay/XML/Text": {
+      "depot": 16870,
+      "en": "00904c928406b1d593ff7be8d86d86215b780e7d13fc958fc7debfb538d3761a",
+      "zh": "4dd79362dd65f9405624bd2997fb76a3898c4bb7fe663c780e110d4af334ab00"
+    },
+    "DLC/Expansion/DLC/DLC_05/Gameplay/XML/Text": {
+      "depot": 16870,
+      "en": "737ded0e76a2f223535f985a080e1daf924b61e7bf3412fb172871f95a4eb37a",
+      "zh": "3a483e2d4de7952efd10f64c86d6d0f44551cfa8dc34ba1fb336e8612025d583"
+    },
+    "DLC/Expansion/DLC/DLC_Deluxe/Gameplay/XML/Text": {
+      "depot": 16870,
+      "en": "7fab59804b4c454d27a134018a8aaf1b82fd564671acd997cd9e7086acc8cd84",
+      "zh": "869d75c5b4626c47bab7a450d36d9013c28a1ceff3b4cf713b1eb426465d24e4"
+    },
+    "DLC/Expansion/Gameplay/XML/Text": {
+      "depot": 16870,
+      "en": "49c650bacc3c03f846a179aacb43cae0616ff4616fd37f797f8e88615ee46eb7",
+      "zh": "a96fd93c6cb9144f0f8bf3e571d45859c3856a509c865c1a648a59f6519e163c"
+    },
+    "DLC/Expansion2/Gameplay/XML/Text": {
+      "depot": 235580,
+      "en": "efd7a60b84d1d6afd082f4777c2361bbff90f915d25a153ae26ec14fc39d822b",
+      "zh": "621136338a2d6d23eafe49a3e7ca3068fcf4cfb00719c0f1e816ff963ead1239"
+    },
+    "DLC/Shared/Gameplay/XML/Text": {
+      "depot": null,
+      "en": "a669e9de5e3e5a71a2ab51a1528f1e138da107fe3c4451f600b9fe22e85f6484",
+      "zh": null
+    },
+    "Gameplay/XML/NewText": {
+      "depot": 235586,
+      "en": "a28b5e86c0f519304b20133d977a6d4da16a09b9b5e44447c4531e369699ceec",
+      "zh": "213ae28a173a46486b04113fca9cd5bee718dfad6d1b26a2c6cab5caf39c7254"
+    }
+  }
+}

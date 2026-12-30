@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/baseline.json
+!/build.py
+!/fonts.py
+!/localize.py
+!/manage.py
+!/steam.py
+!/civ5.py
+!/Civ5.command
+!/tests/
+!/tests/test_public.py
